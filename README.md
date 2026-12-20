@@ -1,20 +1,20 @@
 ## Hi, I'm Natasha
 
-**Senior Analyst - AI & Automation @ California Burrito** (QSR chain, 100+ stores across India).
-I own the company's AI & automation roadmap end to end - from stakeholder problem to production system.
+I bring AI and automation to businesses whose product isn't tech. Right now that's California Burrito, a QSR chain with 150+ stores across India, where I'm a Senior Analyst and founded the in-house tech team.
 
-Most of my work ships inside private company repos. What I build day to day:
+Most of my work ships in private company repos. What it does:
 
-- **AI invoice reconciliation platform** - Gemini Vision extracts data from invoice images, Claude (Anthropic API) maps invoices to POs/GRNs; clean matches auto-approve, exceptions route to human review before ERP upload
-- **AI-assisted HR onboarding** - custom web form, AI document extraction + verification, HR approval dashboard, automatic employee creation in the HRMS via API
-- **Dine-in sales reconciliation web app** (React + FastAPI on Azure) - cut a 6-hour weekly finance process to 15 minutes across 6-8 delivery aggregators
-- **Internal web apps** - kitchen production-planning screen driven by sales data, employee training platform with assessments, maintenance ticketing, fill-rate dashboard
-- **Automation & data pipelines** - nightly scheduled ERP-to-SQL pipelines, self-hosted n8n on Azure, Playwright browser automation, PDF extraction with PDFPlumber + pandas
+- **Procure-to-pay on ERPNext:** core member of the team building our internal indent → PO → GRN platform, live in 55 Bangalore stores (~110 POs/day). I build its integrations: GST e-way bill and e-invoice (Masters India), vendor PO emails, and a Hyperpure (Zomato) ordering API in testing.
+- **AI invoice reconciliation:** Gemini Vision extracts invoice line items, and Claude matches them to POs and GRNs. Clean matches auto-approve, and exceptions go to Finance. Live across 55 stores.
+- **HR onboarding:** AI document verification, an HR approval dashboard and Keka HRMS API integration for ~100 hires a month.
+- **Kitchen production planner:** sales projection → ERPNext BOMs → hourly prep plans, used by 55 stores.
+- **Delivery reconciliation:** a 4-way match of POS, Swiggy/Zomato/Ownly/Flipkart/Swish reports, commission invoices and bank payouts (in testing).
+- **Automation:** self-hosted n8n on Azure, Playwright/PyAutoGUI scripts, Azure Data Factory pipelines.
 
-Also ran my company's first AI hackathon - coaching 5 teams of non-technical colleagues to automate their own work with AI tools.
+I build with AI-assisted development (Claude Code, Codex), working from the business problem through requirements, deployment and adoption.
 
-**Stack:** Python | JavaScript | SQL | React | Node.js | FastAPI | Anthropic API | Gemini API | n8n | Azure
+**Public projects:** [Coach](https://github.com/natasha-mac/ai-fitness-coach) (AI fitness coach: Next.js, Supabase, Gemini) · [Lunch Master](https://github.com/natasha-mac/lunch-master-app) (expense-splitting app with CI/CD and 110 automated tests: Cloudflare Workers, D1)
 
-**Education:** MS Computer Information Systems, Boston University | BCom (Hons) Accounting & Finance, NMIMS
+**Education:** MS Computer Information Systems, Boston University · BCom (Hons) Accounting & Finance, NMIMS
 
-Contact: natasha.machado1@outlook.com | [LinkedIn](https://www.linkedin.com/in/natasha-e-machado/)
+**Contact:** natasha.machado1@outlook.com · [LinkedIn](https://www.linkedin.com/in/natasha-e-machado)
